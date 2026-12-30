@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Build application
-       run: echo "Building application..."
+        run: echo "Building application..."
 
   test:
     needs: build
