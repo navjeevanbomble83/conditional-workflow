@@ -1,4 +1,4 @@
-name: conditional-ci
+name: Conditional CI Pipeline
 on: push
 jobs:
   build:
